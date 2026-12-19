@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Synopsis — project context
 
 Synopsis turns the executable examples scattered through a repository into the
